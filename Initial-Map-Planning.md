@@ -27,6 +27,7 @@ There are also entrances on each spawn side that branch out from the main path. 
 With all of this in mind, I made a much more clean and refined version of the map.
 
 ![QuakeMultiplayerMap](https://github.com/sonkiboy/HKQuakeMap/assets/116220024/f78856c8-d214-48ba-99d6-21630c5eeb98)
+_- Upper Left Note: Above path and under path are on both sides._
 
 This is a cohesive map of what the map looks like. It's split into two, divided by the red line in the photo to show both the above path, and the under path in one map. Both sides are completely identical, so while it feels asymmetrical, it's just mirrored over both axis. 
 
